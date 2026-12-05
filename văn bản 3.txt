@@ -363,7 +363,7 @@
             }
             updateUI(false);
             audioUpload.value = '';
-            trackName.textContent = 'Đang chọn: Giai điệu Happy Birthday mặc định';
+            trackName.textContent = 'Đang chọn: https://youtu.be/tpC-V9tc4mU?si=SfrREE79bQWuMUZx';
             resetAudioBtn.classList.add('hidden');
         });
     </script>
